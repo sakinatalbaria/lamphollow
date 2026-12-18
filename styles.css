@@ -1,0 +1,54 @@
+:root{--soot:#0A0806;--ink:#12100D;--bone:#EFE7DA;--dim:#A79C8B;--faint:#6E655A;--lamp:#E3A85C;--thread:#C0392B;--line:rgba(239,231,218,.13)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--soot);color:var(--bone);font:400 17px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.nav{position:fixed;inset:0 0 auto;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:1.15rem min(4vw,2.4rem);background:linear-gradient(180deg,rgba(10,8,6,.92),rgba(10,8,6,0))}
+.brand{display:flex;align-items:center;gap:.6rem;font:500 1rem/1 'EB Garamond',serif;letter-spacing:.16em;text-transform:uppercase}
+.brand svg{width:20px;height:20px;flex:0 0 auto}
+.nav nav{display:flex;gap:1.6rem;font-size:.83rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.nav nav a:hover{color:var(--bone)}
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;padding:0 0 clamp(2.5rem,6vh,5rem);overflow:hidden}
+.art{position:absolute;inset:0;pointer-events:none}
+.art .glow{position:absolute;top:-18vh;right:-6vw;width:78vw;height:78vw;max-width:1100px;max-height:1100px;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(227,168,92,.30),rgba(227,168,92,.10) 38%,rgba(227,168,92,0) 68%)}
+.art .bulb{position:absolute;top:22vh;right:19vw;width:14px;height:14px;border-radius:50%;background:#FFE2B0;box-shadow:0 0 34px 12px rgba(255,214,150,.5),0 0 120px 60px rgba(227,168,92,.22)}
+.art .thread{position:absolute;left:-4vw;bottom:-8vh;width:120vw;height:60vh;border-top:1px solid rgba(192,57,43,.85);transform:rotate(-13deg);transform-origin:left center}
+.art .thread::after{content:"";position:absolute;right:12vw;top:-1px;width:120px;height:1px;background:var(--thread);box-shadow:0 0 12px 1px rgba(192,57,43,.7)}
+.hero-in{position:relative;width:min(1180px,92vw);margin:0 auto}
+.eyebrow{font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;color:var(--lamp);margin:0 0 1.2rem}
+h1{font:500 clamp(3.6rem,12vw,9.5rem)/0.9 'EB Garamond',serif;letter-spacing:-.025em;margin:0 0 1.4rem}
+.logline{max-width:36ch;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.55;color:#DCD2C4;margin:0 0 1.1rem}
+.meta{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 2rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:2px;font-size:.86rem;letter-spacing:.1em;text-transform:uppercase;background:var(--lamp);color:#161006;border:1px solid var(--lamp)}
+.btn.ghost{background:transparent;color:var(--bone);border-color:rgba(239,231,218,.28)}
+.btn.ghost:hover{border-color:var(--bone)}
+section{padding:clamp(4rem,10vh,7.5rem) 0;border-top:1px solid var(--line)}
+h2{font:500 clamp(1.7rem,3vw,2.6rem)/1.15 'EB Garamond',serif;letter-spacing:-.01em;margin:0 0 1rem}
+.lede{max-width:58ch;color:#CFC5B7;margin:0 0 2.6rem}
+.rules{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.rules li{display:grid;grid-template-columns:3.4rem 1fr;gap:1.4rem;padding:1.5rem 0;border-top:1px solid var(--line);align-items:start}
+.rules li:first-child{border-top:0}
+.rules .n{font-size:.78rem;letter-spacing:.18em;color:var(--lamp);padding-top:.45rem}
+.rules p{margin:0;font-size:1.02rem;color:#E4DACB}
+.rules small{display:block;margin-top:.35rem;color:var(--faint);font-size:.86rem}
+.films{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.film{display:grid;grid-template-columns:5.5rem 1fr auto;gap:1.5rem;align-items:baseline;padding:1.7rem 0;border-top:1px solid var(--line)}
+.film .no{font-size:.8rem;letter-spacing:.18em;color:var(--lamp)}
+.film h3{font:500 1.5rem/1.25 'EB Garamond',serif;margin:0 0 .4rem}
+.film p{margin:0;color:var(--dim);font-size:.97rem;max-width:52ch}
+.film .rt{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);white-space:nowrap}
+.note{max-width:62ch;color:#CFC5B7}
+.note p{margin:0 0 1.1rem}
+footer{border-top:1px solid var(--line);padding:2.4rem 0 3rem;color:var(--faint);font-size:.83rem}
+footer .row{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+@media (max-width:720px){
+ .nav nav{display:none}
+ h1{font-size:clamp(3rem,17vw,5rem)}
+ .hero{min-height:88svh}
+ .film{grid-template-columns:3.2rem 1fr;gap:1rem}
+ .film .rt{grid-column:2;color:var(--faint)}
+ .art .glow{right:-30vw;top:-10vh}
+ .art .bulb{right:26vw;top:26vh}
+}
